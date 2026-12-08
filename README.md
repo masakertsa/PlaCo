@@ -51,3 +51,7 @@ To protect the removable access panel from forklift impacts, weather, and struct
 Designed for continuous shuttle routes between central distribution hubs and retail stores:
 1. Full containers are unloaded at the store dock and immediately swapped for empty containers (or containers backhauled with flattened cardboard/plastic recycling).
 2. Store staff roll containers directly to aisles, lift out the vertical slide door for ergonomic stocking, or use the branded container directly as a floor display.
+
+MIT License
+
+Copyright (c) 2026 Matti Keränen
