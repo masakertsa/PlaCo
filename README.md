@@ -69,7 +69,7 @@ flowchart TB
 • 10 cm Outward-Sloped Lower Sill: A rigid 10 cm bottom threshold ties the front H-profile piers together structurally, prevents packaged goods from sliding out when the door is removed on the retail floor, and features an outward slope ("drip bevel") that drains rainwater away from the bottom channel to prevent winter freeze-up.
 • 1.0–1.5 cm Gravity-Drop Slide Panel: The removable front panel weighs only ~3.5–5 kg, slides smoothly down the vertical U-groove by gravity, and seats flush against the sloped sill without hinges, latches, or springs.
 
-⚖️ Load Capacity & Stacking Ratings
+## ⚖️ Load Capacity & Stacking Ratings
 
 
 Metric	Rating	Operational Benefit
@@ -83,7 +83,7 @@ Bottom Container Static Load
 	~800 kg	Rigid H-profile piers carry 100% of upper stack weight with zero cargo crush.
 
 
-🏪 Two-Tier Retail Floor Display (78–156 cm Ergonomic Zone)
+## 🏪 Two-Tier Retail Floor Display (78–156 cm Ergonomic Zone)
 
 In retail stores, two stacked containers (2 × 78 cm = 156 cm) function directly as a ready-to-shop aisle display:
 1. Waist-to-Eye-Level Picking: Removing the upper container's slide panel exposes merchandise between 78 cm and 156 cm—the optimal ergonomic reach and sightline zone for shoppers—while the 10 cm sill keeps bottom-layer items securely contained.
