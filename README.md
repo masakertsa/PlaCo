@@ -34,10 +34,38 @@ To protect the removable access panel from forklift impacts, weather, and struct
 * **Tool-Free Replacement & Passive Stack Locking:** Damaged doors slide straight out and are replaced in seconds (with broken panels ground directly back into recycled feedstock). When stacked, the upper container's base physically blocks the vertical slide slot, locking the lower door shut during transit without latches or hinges.
 
 ---
-Side Cross-Section: Gravity-Drop Slide Panel & Sloped 10 cm Threshold
+### Side Cross-Section: Gravity-Drop Slide Panel & Sloped 10 cm Threshold
 
-Näytä koodi
-Lataa diagrammin SVG
+```mermaid
+flowchart TB
+    subgraph Upper ["⬆️ UPPER CONTAINER BASE (Locks panel in place)"]
+        direction LR
+        Lip["💧 Integrated Rain Lip (Drip Edge)"]
+    end
+
+    subgraph Panel ["🚪 1.0–1.5 cm Gravity-Drop Slide Panel"]
+        direction TB
+        Door["Lightweight (~3.5–5 kg), tool-free removable panel<br>Slides down vertical U-groove by gravity<br>Zero hinges, latches, or springs"]
+        Cargo["📦 INTERIOR CARGO SPACE<br>Max payload: 340 kg / unit"]
+    end
+
+    subgraph Threshold ["⬇️ 10 cm Fixed Lower Sill (Kickplate)"]
+        direction LR
+        Sill["Outward-sloped top (Drip Bevel):<br>• Sheds rainwater & meltwater away from channel<br>• Retains goods when door is open on retail floor"]
+    end
+
+    Base["🚜 FORKLIFT / PALLET JACK BASE (120 × 100 cm)"]
+
+    Upper -- "Blocks vertical lift during transit" --> Panel
+    Panel -- "Seats flush against bevel" --> Threshold
+    Threshold --- Base
+
+    style Upper fill:#e2e8f0,stroke:#475569,stroke-width:2px,color:#0f172a
+    style Panel fill:#f8fafc,stroke:#0284c7,stroke-width:2px,color:#0f172a
+    style Threshold fill:#fef3c7,stroke:#d97706,stroke-width:2px,color:#0f172a
+    style Base fill:#cbd5e1,stroke:#334155,stroke-width:2px,color:#0f172a
+```
+
 • 10 cm Outward-Sloped Lower Sill: A rigid 10 cm bottom threshold ties the front H-profile piers together structurally, prevents packaged goods from sliding out when the door is removed on the retail floor, and features an outward slope ("drip bevel") that drains rainwater away from the bottom channel to prevent winter freeze-up.
 • 1.0–1.5 cm Gravity-Drop Slide Panel: The removable front panel weighs only ~3.5–5 kg, slides smoothly down the vertical U-groove by gravity, and seats flush against the sloped sill without hinges, latches, or springs.
 
