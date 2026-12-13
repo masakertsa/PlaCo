@@ -34,8 +34,6 @@ To protect the removable access panel from forklift impacts, weather, and struct
 * **Tool-Free Replacement & Passive Stack Locking:** Damaged doors slide straight out and are replaced in seconds (with broken panels ground directly back into recycled feedstock). When stacked, the upper container's base physically blocks the vertical slide slot, locking the lower door shut during transit without latches or hinges.
 
 ---
-
-## 🚀 Key Operational & Logistics Features
 Side Cross-Section: Gravity-Drop Slide Panel & Sloped 10 cm Threshold
 
 Näytä koodi
@@ -62,6 +60,9 @@ Bottom Container Static Load
 In retail stores, two stacked containers (2 × 78 cm = 156 cm) function directly as a ready-to-shop aisle display:
 1. Waist-to-Eye-Level Picking: Removing the upper container's slide panel exposes merchandise between 78 cm and 156 cm—the optimal ergonomic reach and sightline zone for shoppers—while the 10 cm sill keeps bottom-layer items securely contained.
 2. High-Visibility Branding (IML): Smooth recycled HDPE/PP wall and door surfaces support durable In-Mold Labeling (IML) or swappable campaign graphics, turning transport containers directly into branded store fixtures with zero cardboard waste.
+
+## 🚀 Key Operational & Logistics Features
+
 * **Uniform Handling for Forklift Operators & AGVs:** Standardized dimensions, rigid forklift pockets, and interlocking stacking feet eliminate guesswork, fork adjustments, and swaying/toppling pallet stacks—boosting loading speed and safety for human operators and Automated Guided Vehicles (AGVs) alike.
 * **Crush-Proof Cargo Protection:** Rigid walls bear 100% of vertical stacking loads, protecting fragile, air-filled packaging (such as potato chip bags) from crushing and eliminating single-use cardboard display boxes.
 * **Drive-Through UHF RFID & Pool Tracking:** Unlike metal cages that block radio waves, recycled plastic is RF-transparent. Forklifts can drive full 3-high stacks straight through dock RFID gates for instant, hands-free inventory and closed-loop pool tracking.
