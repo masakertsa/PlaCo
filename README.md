@@ -36,7 +36,32 @@ To protect the removable access panel from forklift impacts, weather, and struct
 ---
 
 ## 🚀 Key Operational & Logistics Features
+Side Cross-Section: Gravity-Drop Slide Panel & Sloped 10 cm Threshold
 
+Näytä koodi
+Lataa diagrammin SVG
+• 10 cm Outward-Sloped Lower Sill: A rigid 10 cm bottom threshold ties the front H-profile piers together structurally, prevents packaged goods from sliding out when the door is removed on the retail floor, and features an outward slope ("drip bevel") that drains rainwater away from the bottom channel to prevent winter freeze-up.
+• 1.0–1.5 cm Gravity-Drop Slide Panel: The removable front panel weighs only ~3.5–5 kg, slides smoothly down the vertical U-groove by gravity, and seats flush against the sloped sill without hinges, latches, or springs.
+
+⚖️ Load Capacity & Stacking Ratings
+
+
+Metric	Rating	Operational Benefit
+Max Payload per Container
+	340 kg	Ideal for light-to-medium cargo without risking structural flex.
+Container Tare Weight
+	~35–45 kg (60 kg max allowance)	Light enough for easy manual handling of empty units and panels.
+Max 3-High Stack Weight
+	1,200 kg (3 × 340 kg + tare)	Safely within standard forklift and semi-trailer floor/LDM limits.
+Bottom Container Static Load
+	~800 kg	Rigid H-profile piers carry 100% of upper stack weight with zero cargo crush.
+
+
+🏪 Two-Tier Retail Floor Display (78–156 cm Ergonomic Zone)
+
+In retail stores, two stacked containers (2 × 78 cm = 156 cm) function directly as a ready-to-shop aisle display:
+1. Waist-to-Eye-Level Picking: Removing the upper container's slide panel exposes merchandise between 78 cm and 156 cm—the optimal ergonomic reach and sightline zone for shoppers—while the 10 cm sill keeps bottom-layer items securely contained.
+2. High-Visibility Branding (IML): Smooth recycled HDPE/PP wall and door surfaces support durable In-Mold Labeling (IML) or swappable campaign graphics, turning transport containers directly into branded store fixtures with zero cardboard waste.
 * **Uniform Handling for Forklift Operators & AGVs:** Standardized dimensions, rigid forklift pockets, and interlocking stacking feet eliminate guesswork, fork adjustments, and swaying/toppling pallet stacks—boosting loading speed and safety for human operators and Automated Guided Vehicles (AGVs) alike.
 * **Crush-Proof Cargo Protection:** Rigid walls bear 100% of vertical stacking loads, protecting fragile, air-filled packaging (such as potato chip bags) from crushing and eliminating single-use cardboard display boxes.
 * **Drive-Through UHF RFID & Pool Tracking:** Unlike metal cages that block radio waves, recycled plastic is RF-transparent. Forklifts can drive full 3-high stacks straight through dock RFID gates for instant, hands-free inventory and closed-loop pool tracking.
